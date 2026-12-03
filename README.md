@@ -37,3 +37,5 @@ My development log for learning and building on Nervos CKB.
 - [Week 10 evidence](evidence/week-10/README.md)
 - [Week 11 report](reports/week-11.md)
 - [Week 11 evidence](evidence/week-11/README.md)
+- [Week 12 report](reports/week-12.md)
+- [Week 12 evidence](evidence/week-12/README.md)
